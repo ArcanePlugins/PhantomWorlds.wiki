@@ -1,3 +1,3 @@
 Welcome to the PhantomWorlds wiki!
 
-Currently not completed. Please contact me on my Discord server for support.
+Please see the side bar on the right which includes all of the Wiki pages.
