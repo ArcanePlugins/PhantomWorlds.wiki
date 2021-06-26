@@ -1,1 +1,2 @@
-Work in progress
+* Uses Maven.
+* Command: `mvn clean package`
