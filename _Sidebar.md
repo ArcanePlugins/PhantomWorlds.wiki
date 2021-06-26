@@ -1,5 +1,11 @@
-# Test
-...
+# For Server Owners
+* [Installation](https://github.com/lokka30/PhantomWorlds/wiki/Installation)
+* [Commands and Permissions](https://github.com/lokka30/PhantomWorlds/wiki/Commands-and-Permissions)
 
-# Test
-...
+
+# For Developers
+* [Contributing to PW](https://github.com/lokka30/PhantomWorlds/wiki/Contributing)
+* [Compiling PW](https://github.com/lokka30/PhantomWorlds/wiki/Compiling)
+
+# Miscellaneous
+* [PW's Changelog](https://github.com/lokka30/PhantomWorlds/blob/master/CHANGELOG.md)
