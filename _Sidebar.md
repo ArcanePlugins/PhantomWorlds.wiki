@@ -1,4 +1,4 @@
-# Download
+# Description & Download
 * [SpigotMC Resource Page](https://www.spigotmc.org/resources/phantomworlds.84099/)
 
 # For Server Owners
