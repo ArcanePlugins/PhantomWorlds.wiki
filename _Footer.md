@@ -1,1 +1,3 @@
-[Click here](https://discord.io/arcaneplugins) to join the ArcanePlugins Discord Server. Here, you can kindly ask for assistance with the plugin, or have a chat with the other members :)
+Contact the ArcanePlugins team if you have any issues, suggestions or queries:
+* [Join the ArcanePlugins Discord Server](https://discord.io/arcaneplugins)
+* [PM lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30)
