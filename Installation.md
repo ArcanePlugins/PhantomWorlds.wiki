@@ -1,6 +1,6 @@
 ## Requirements
 * Requires a Spigot/Bukkit-based server (SpigotMC, PaperMC, CraftBukkit, etc).
-* Minimum supported version is `MC 1.7`. Older versions may work but are unsupported.
+* Oldest supported version is `MC 1.7`. Older versions may work but are unsupported. I will prioritize the newer versions over the older.
 
 ## Instructions
 1. Download the plugin's `.jar` file from the [SpigotMC resource page](https://www.spigotmc.org/resources/phantomworlds.84099/).
