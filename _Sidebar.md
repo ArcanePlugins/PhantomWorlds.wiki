@@ -4,6 +4,7 @@
 # For Server Owners
 * [Installation](https://github.com/lokka30/PhantomWorlds/wiki/Installation)
 * [Commands and Permissions](https://github.com/lokka30/PhantomWorlds/wiki/Commands-and-Permissions)
+* [Frequently Asked Questions](https://github.com/lokka30/PhantomWorlds/wiki/Frequently-Asked-Questions)
 * [Community Translations](https://github.com/lokka30/PhantomWorlds/wiki/Commuinity-Translations)
 
 # For Developers
