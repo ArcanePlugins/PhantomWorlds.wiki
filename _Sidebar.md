@@ -4,11 +4,13 @@
 # For Server Owners
 * [Installation](https://github.com/lokka30/PhantomWorlds/wiki/Installation)
 * [Commands and Permissions](https://github.com/lokka30/PhantomWorlds/wiki/Commands-and-Permissions)
+* [Community Translations](https://github.com/lokka30/PhantomWorlds/wiki/Commuinity-Translations)
 
 # For Developers
 * [Contributing to PW](https://github.com/lokka30/PhantomWorlds/wiki/Contributing)
 * [Compiling PW](https://github.com/lokka30/PhantomWorlds/wiki/Compiling)
 
-# Miscellaneous
+# Other Pages
+* [Credits](https://github.com/lokka30/PhantomWorlds/wiki/Credits)
 * [Changelog](https://github.com/lokka30/PhantomWorlds/blob/master/CHANGELOG.md)
 * [bStats Metrics Notice](https://github.com/lokka30/PhantomWorlds/wiki/bStats-Metrics-Notice)
