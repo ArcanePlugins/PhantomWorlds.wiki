@@ -1,8 +1,11 @@
-This page is currently not available. I will work on this as soon as I can find the time to :)
+I published PW 2 on the day my holidays ended, so I don't have much time to work on the Wiki. I'll do my best! Don't worry - this page will be updated in the near future, it will be *far* better than what it is currently.
+
 Please contact me if you need any help.
 
+# Commands
 For all commands, run `/pw`.
 
+# Permissions
 Here are all of the permissions. I'll make this so much easier to understand when I am able to sit down and edit this properly.
 ```
 permissions:
