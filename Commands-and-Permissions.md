@@ -3,7 +3,7 @@ I published PW 2 on the day my holidays ended, so I don't have much time to work
 Please contact me if you need any help.
 
 # Commands
-For all commands, run `/pw`.
+For all commands, run `/pw`. Yep.. that's all I can provide for now. 😄 
 
 # Permissions
 Here are all of the permissions. I'll make this so much easier to understand when I am able to sit down and edit this properly.
