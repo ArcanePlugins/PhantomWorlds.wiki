@@ -5,7 +5,7 @@
 * [Installation](https://github.com/lokka30/PhantomWorlds/wiki/Installation)
 * [Commands and Permissions](https://github.com/lokka30/PhantomWorlds/wiki/Commands-and-Permissions)
 * [Frequently Asked Questions](https://github.com/lokka30/PhantomWorlds/wiki/Frequently-Asked-Questions)
-* [Community Translations](https://github.com/lokka30/PhantomWorlds/wiki/Commuinity-Translations)
+* [Community Translations](https://github.com/lokka30/PhantomWorlds/wiki/Community-Translations)
 
 # For Developers
 * [Contributing to PW](https://github.com/lokka30/PhantomWorlds/wiki/Contributing)
