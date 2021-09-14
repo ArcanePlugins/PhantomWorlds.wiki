@@ -8,4 +8,4 @@
 * lokka30
 
 # Contributors
-* None as of yet :(
+* [@madison-allen](https://github.com/madison-allen)
