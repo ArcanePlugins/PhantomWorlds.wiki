@@ -8,4 +8,4 @@
 * lokka30
 
 # Contributors
-* [@madison-allen](https://github.com/madison-allen)
+* [@madison-allen](https://github.com/madison-allen): solved #24 and #25
