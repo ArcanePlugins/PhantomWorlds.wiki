@@ -1,13 +1,60 @@
-I published PW 2 on the day my holidays ended, so I don't have much time to work on the Wiki. I'll do my best! Don't worry - this page will be updated in the near future, it will be *far* better than what it is currently.
-
-Please contact me if you need any help.
-
 # Commands
-For all commands, run `/pw`. Yep.. that's all I can provide for now. 😄 
+
+* `/phantomworlds compatibility` - Run a compatibility check for your server.
+
+* `/phantomworlds create <world> <environment> [options...]` - Start the process of creating a new world.
+  * Argument 1: `world` (required) - World name.
+  * Argument 2: `environment` (required) - The world environment.
+    * Valid options are as follows:
+      * `NORMAL` (aka. the overworld [you are probably looking for this one])
+      * `NETHER`
+      * `THE_END`
+      * `CUSTOM` (advanced users only)
+  * Argument 3: `options...` (optional) - Additional world options to be specified, such as world generators, seeds, etc.
+    * `generateStructures:` - Whether structures, such as villages will be generated in this world.
+      * Valid options: `true` and `false`; e.g. `generateStructures:false`
+    * `generator` - The world generator to use for this world.
+      * Valid options: `<YourGeneratorHere>`; e.g. `generator:CleanroomGenerator:.` if you are using [CleanroomGenerator](https://dev.bukkit.org/projects/cleanroomgenerator)
+    * `generatorSettings` - Advanced generator settings, supplied in JSON.
+      * Valid options: Too many to supply here; read more about it [here](https://minecraft.fandom.com/wiki/Java_Edition_level_format#generatorOptions_tag_format).
+    * `hardcore` - Whether this world will follow the hardcore ruleset.
+      * Valid options: `true` and `false`; e.g. `hardcore:true`
+    * `seed` - The seed to use.
+      * Valid options: `<YourSeedHere>`; e.g. `seed:847479976687857`
+    * `type` - The type of world you want generated.
+      * Valid options: `AMPLIFIED`, `FLAT`, `LARGE_BIOMES` and `NORMAL`; e.g. `type:FLAT`
+    * `spawnMobs` - Whether monsters can spawn in this world.
+      * Valid options: `true` and `false`; e.g. `spawnMobs:false`
+    * `spawnAnimals` - Whether animals can spawn in this world.
+      * Valid options: `true` and `false`; e.g. `spawnAnimals:false`
+    * `keepSpawnInMemory` - Whether the spawn area will be loaded in memory at all times (for high traffic areas, leave this on)
+      * Valid options: `true` and `false`; e.g. `keepSpawnInMemory:false`
+    * `allowPvP` - Whether players will be able to attack other players in this world.
+      * Valid options: `true` and `false`; e.g. `allowPvP:false`
+    * `difficulty` - The difficulty for this world.
+      * Valid options: `PEACEFUL`, `EASY`, `NORMAL` and `HARD`; e.g. `difficulty:HARD`
+
+* `/phantomworlds debug <method>` - Debug a method from PhantomWorlds (for assisting a developer find bugs).
+
+* `/phantomworlds info` - Learn more about PhantomWorlds.
+
+* `/phantomworlds list` - List all worlds currently being handled by PhantomWorlds.
+
+* `/phantomworlds reload` - Reload configuration files and world files from PhantomWorlds.
+
+* `/phantomworlds setspawn [x] [y] [z] [world] [yaw] [pitch]` - Set the spawn location for a world.
+
+* `/phantomworlds spawn [player]` - Teleport yourself or another player to the spawn location for a world.
+
+* `/phantomworlds teleport <world>` - Teleport to a world.
+
+* `/phantomworlds unload <world>` - Unload a world from the server (does NOT delete world data).
+
+(Thanks [@ArtelGG](https://github.com/ArtelGG/) for contributing this part of the Wiki!)
 
 # Permissions
-Here are all of the permissions. I'll make this so much easier to understand when I am able to sit down and edit this properly.
-```
+
+```yaml
 permissions:
   phantomworlds.*:
     default: op
